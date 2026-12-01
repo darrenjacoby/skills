@@ -1,6 +1,6 @@
 {
   "name": "darrenjacoby",
-  "description": "Darren Jacoby's skills for design and decisions.",
+  "description": "Personal skills for systematic and careful work.",
   "owner": {
     "name": "Darren Jacoby",
     "url": "https://jacoby.dev"
@@ -9,7 +9,7 @@
     {
       "name": "jacoby",
       "source": "./",
-      "description": "Design principles stated as tests that can be failed, and calibrated asks for putting decisions to the user."
+      "description": "Personal skills for systematic and careful work."
     }
   ]
 }
