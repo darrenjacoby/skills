@@ -4,7 +4,7 @@ Optional; run it only when the user says "check in". It promotes the kinds of re
 
 ## The record
 
-Claude Code keeps each session as JSONL in `~/.claude/projects/<project>/<session>.jsonl`, one folder per project, and deletes files older than 30 days by default. Read every project's folder: trust carries across projects. Each answered AskUserQuestion is one line whose `toolUseResult` holds `questions` (each with `question`, `header` and `options[].label`) and `answers` (question text to the chosen label, or to the user's typed text). For each question in the last 30 days:
+Claude Code keeps each session as JSONL in `<config>/projects/<project>/<session>.jsonl`, where `<config>` is `$CLAUDE_CONFIG_DIR` if it is set and `~/.claude` otherwise, one folder per project, and deletes files older than 30 days by default. Read every project's folder: trust carries across projects. Each answered AskUserQuestion is one line whose `toolUseResult` holds `questions` (each with `question`, `header` and `options[].label`) and `answers` (question text to the chosen label, or to the user's typed text). For each question in the last 30 days:
 
 - **Recommended:** the option label containing "(Recommended". Skip questions without one.
 - **Kind:** the first word of that label made of letters, lowercased: "Leave both (Recommended, 85%)" is *leave*, "#2146: fix it (Recommended, 80%)" is *fix*.

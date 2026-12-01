@@ -9,7 +9,7 @@ Calm competence. A quiet framework for complex work.
 
 The framework can be restrained while the work it supports is rich, dense, complex and personal. Restraint belongs to the container, never to the content.
 
-Rulings anyone could sign. This layer rules on form, but impersonally, and carries no brand identity: no typeface, no palette, no motif. The personal answer to it lives in `design-taste`; the numbers that check it live in `design-verify`.
+Rulings anyone could sign. This layer rules on form, but impersonally, and carries no brand identity: no typeface, no palette, no motif. The personal answer to it lives in `design-taste`, and the numbers that check it live in `design-verify`. Neither is published, and this layer stands on its own without them.
 
 ---
 
@@ -121,7 +121,7 @@ This is the principle most often dropped in translation, and the one most releva
 
 ### 10. Good design is as little design as possible
 
-> Less, but better — because it concentrates on the essential aspects.
+> Less, but better: because it concentrates on the essential aspects.
 
 **Test:** The final pass before delivery only removes. You must be able to name what came out.
 
