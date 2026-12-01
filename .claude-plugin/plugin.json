@@ -1,0 +1,17 @@
+{
+  "name": "jacoby",
+  "description": "Design principles stated as tests that can be failed, and calibrated asks for putting decisions to the user.",
+  "author": {
+    "name": "Darren Jacoby",
+    "url": "https://jacoby.dev"
+  },
+  "repository": "https://github.com/darrenjacoby/skills",
+  "license": "MIT",
+  "keywords": [
+    "design",
+    "rams",
+    "design-engineering",
+    "decisions",
+    "agent-skills"
+  ]
+}

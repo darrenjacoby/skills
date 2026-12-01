@@ -1,0 +1,15 @@
+{
+  "name": "darrenjacoby",
+  "description": "Darren Jacoby's skills for design and decisions.",
+  "owner": {
+    "name": "Darren Jacoby",
+    "url": "https://jacoby.dev"
+  },
+  "plugins": [
+    {
+      "name": "jacoby",
+      "source": "./",
+      "description": "Design principles stated as tests that can be failed, and calibrated asks for putting decisions to the user."
+    }
+  ]
+}
