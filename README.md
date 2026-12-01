@@ -1,7 +1,4 @@
-# Agent Skills
-
-Fourteen design principles for software, each one a test that can be failed.
-Dieter Rams' ten restated for software, plus four expanded for it.
+# Skills
 
 ## design-sensibility
 
@@ -17,18 +14,3 @@ This is the shareable layer of a three-layer stack. The other two hold one
 person's visual identity, and the values and checks that verify it; they are
 not published, because they are not rulings anyone could sign. The skill names
 them where it hands work over.
-
-### Install
-
-```sh
-git clone https://github.com/darrenjacoby/skills.git
-ln -s "$PWD/skills/design-sensibility" ~/.claude/skills/design-sensibility
-```
-
-### Usage
-
-Audits come back as a table: Principle · Verdict · What to change, verdicts
-Pass / Weak / Fail. Honest, thorough, environmentally friendly, forgiving and
-colocated get no partial credit. They are correctness, not taste.
-
-The goal is not compliance with the stack. The goal is better software.
