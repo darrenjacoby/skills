@@ -8,7 +8,7 @@
 ```
 
 Skills are namespaced, so you call them as `/jacoby:design-sensibility` and
-`/jacoby:calibrated-ask`. Claude picks them up on its own when a request
+`/jacoby:easy-ask`. Claude picks them up on its own when a request
 matches.
 
 ## design-sensibility
@@ -26,7 +26,7 @@ person's visual identity, and the values and checks that verify it; they are
 not published, because they are not rulings anyone could sign. The skill names
 them where it hands work over.
 
-## calibrated-ask
+## easy-ask
 
 Every choice that is yours comes as one question, the recommendation first and
 scored with how likely you are to take it, so most answers are one click. Of
@@ -34,13 +34,23 @@ the asks scored 70%, you should take the recommendation about 7 in 10. Claude
 acts alone at 90% or higher and says what it picked, and never for deploys,
 merges, opening PRs or writes to outside services, whatever the score.
 
-Two extras, each run only when you ask for it by name. **"set up
-calibrated-ask"** adds one line to `~/.claude/CLAUDE.md` so the rules load in
-every session, without which the skill loads only when Claude judges it
-relevant, and mid-task it often does not. **"check in"** reads your local
-transcripts from the last 30 days and offers to stop asking about any kind of
-recommendation you accept 95% of the time or more. Nothing is sent anywhere
-and nothing is stored.
+Reading is the cost. The question plus the recommended option are enough to
+agree on by themselves, and everything a label and a one-line description
+cannot hold — the reasoning, the alternatives that lost — goes in the option
+preview, which only renders for the option you land on. Agreeing costs a
+glance; disagreeing is where the argument is waiting. Several questions arrive
+in one call, most consequential first, so a push-back lands before the work
+resting on it, and the turn after you answer opens with one line per answer
+saying how it was read, because a one-word reply is cheap to send and easy to
+misread.
+
+Two extras, each run only when you ask for it by name. **"set up easy-ask"**
+adds one line to `~/.claude/CLAUDE.md` so the rules load in every session,
+without which the skill loads only when Claude judges it relevant, and
+mid-task it often does not. **"check in"** reads your local transcripts from
+the last 30 days and offers to stop asking about any kind of recommendation
+you accept 95% of the time or more. Nothing is sent anywhere and nothing is
+stored.
 
 ## prior-art
 

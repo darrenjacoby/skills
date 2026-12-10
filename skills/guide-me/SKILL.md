@@ -28,7 +28,7 @@ At most one question per turn, and only about the destination — taste, scope, 
 
 **Spend that one question as an option set.** Three or four options, each one a tracer bullet rather than a description of it, differing in kind and not in degree — three shades of one approach is one option written three times. One of them is recommended, with the reason in a line. A menu with no lean is the **non-decision**: it hands back the work the user came here unable to do.
 
-For how to put the set to them, call the Skill tool with "calibrated-ask".
+For how to put the set to them, call the Skill tool with "easy-ask".
 
 **Test:** every question you ask could be answered by someone who has never read the docs.
 
