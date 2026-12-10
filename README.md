@@ -34,15 +34,20 @@ the asks scored 70%, you should take the recommendation about 7 in 10. Claude
 acts alone at 90% or higher and says what it picked, and never for deploys,
 merges, opening PRs or writes to outside services, whatever the score.
 
-Reading is the cost. The question plus the recommended option are enough to
-agree on by themselves, and everything a label and a one-line description
-cannot hold — the reasoning, the alternatives that lost — goes in the option
-preview, which only renders for the option you land on. Agreeing costs a
-glance; disagreeing is where the argument is waiting. Several questions arrive
-in one call, most consequential first, so a push-back lands before the work
-resting on it, and the turn after you answer opens with one line per answer
-saying how it was read, because a one-word reply is cheap to send and easy to
-misread.
+Reading is the cost. The dialog stays bare — a question, a few words per
+option, one line of description — and everything a label cannot hold goes in
+the chat above it, where prose and diffs render at full width instead of
+inside a cramped monospace pane. You read the argument on the way past, or you
+skip it and click.
+
+The score decides how much argument there is. At 75% or higher you get one
+line on why; below it you get the two leading options head to head, what each
+costs, and the one fact that would settle it — so the writing grows only as
+the call gets closer, and a confident recommendation never arrives dressed up
+as a dilemma. Several questions arrive in one call, most consequential first,
+so a push-back lands before the work resting on it, and the turn after you
+answer opens with one line per answer saying how it was read, because a
+one-word reply is cheap to send and easy to misread.
 
 Two extras, each run only when you ask for it by name. **"set up easy-ask"**
 adds one line to `~/.claude/CLAUDE.md` so the rules load in every session,
@@ -135,5 +140,35 @@ thing left is to build it.
 
 User-invoked: type its name. The posture then holds for the rest of the
 session.
+
+## translate-source
+
+For an article, thread, paper or talk from somewhere else, whose ideas you
+cannot yet attach to anything you build. A summary leaves you where you
+started, so the read is only finished when a file you own would change.
+
+The source is broken into **claims** — sentences that could turn out to be
+false — and each one is marked by what the source actually did with it:
+measured, argued, or merely asserted. An asserted claim is allowed to change
+what you think; only a measured one is allowed to change a file. Then every
+claim lands in exactly one bucket against a project Claude can open: it
+**applies** (with the file, and the smallest change that would prove it),
+**applies changed** (with the substitution and its cost), or **does not
+apply** (with the condition the source needs that your work does not meet).
+That last bucket is what makes the other two worth reading, and a read where
+everything applies means the claims were too vague to fail.
+
+Transfer is structural, never surface. The source's words that also appear in
+your work are the **false friends** of the translation — same spelling,
+different referent, and the reason a read can feel productive and move
+nothing. The test is blunt: restate the claim with every noun from the
+source's domain swapped for yours, and keep only what survives.
+
+It answers in chat by default. `--visual` hands the material to a visual
+skill and rules on what comes back, where the required figure is the mapping
+— each claim beside the thing in your work it lands on, linked both ways.
+Either way you get the source's vocabulary back, spelled the way the source
+spells it, with a note on which word displaces which where your project
+already had one.
 
 MIT.
